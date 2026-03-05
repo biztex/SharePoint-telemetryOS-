@@ -1,0 +1,13 @@
+{
+  "name": "SharePoint",
+  "thumbnailPath": "assets/tos-app.svg",
+  "version": "0.1.0",
+  "mountPoints": {
+    "render": "/render",
+    "settings": "/settings"
+  },
+  "devServer": {
+    "runCommand": "vite --port 5173",
+    "url": "http://localhost:5173"
+  }
+}

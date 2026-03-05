@@ -1,0 +1,44 @@
+/* Title safe zone: 3rem padding from edges (developer-standards) */
+.sharepoint-render {
+  width: 100%;
+  height: 100%;
+  padding: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.sharepoint-render__frame {
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  position: relative;
+}
+
+.sharepoint-render__iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+.sharepoint-render__offscreen {
+  position: fixed;
+  left: -9999px;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.sharepoint-render__offscreen iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
